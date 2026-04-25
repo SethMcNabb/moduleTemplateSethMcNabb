@@ -1,23 +1,19 @@
 # Overview
 
-{Important!  Do not say in this section that this is college assignment.  Talk about what you are trying to accomplish as a software engineer to further your learning.}
+As a software engineer I am working towards developing the skills to make high-impact systems that boost business efficiency. This project is a template of sorts for the upcoming six modules that will each be an opportunity to work on learning new skills and refining existing ones.
 
-{Provide a description of your software}
+This week's code is a simple "Hello World" console log in JavaScript. As I write scripts to move data and automate processes at my job using Google Apps Script I often use console logs to troubleshoot my code.
 
-{Describe your purpose for creating this software.}
+I wrote this code, and did so in JS to kick of the new semester of this class now that vs code, git, and my github repo are all set up!
 
-{Provide a link to your YouTube demonstration.  It should be a one minute demo of the software running and a walkthrough of the code.}
-
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/P-sV57_1_AU)
 
 # Development Environment
 
-{Describe the tools that you used to develop the software}
+The tools used were Microsoft Visual Studio Code, Git, and Github.
 
-{Describe the programming language that you used}
+I used JavaScript!
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
-* [Web Site Name](http://url.link.goes.here)
-* [Web Site Name](http://url.link.goes.here)
+- [Markdown Guide - Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
